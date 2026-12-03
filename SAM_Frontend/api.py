@@ -334,7 +334,6 @@ STUDY = [
     {"kind": "study", "topic": "Free", "title": "Khan Academy", "url": "https://www.khanacademy.org", "text": "Lessons and practice for math, science, humanities and test prep."},
     {"kind": "study", "topic": "Interactive", "title": "Brilliant", "url": "https://brilliant.org", "text": "Hands-on problem solving in math, logic, data and computer science."},
     {"kind": "study", "topic": "Coding", "title": "Boot.dev", "url": "https://www.boot.dev", "text": "Learn back-end programming by writing real code in the browser."},
-    {"kind": "study", "topic": "Mentor", "title": "Lokesh Gaur (Mama)", "url": "", "text": "Ask about tech, careers and study habits from someone who builds software."},
 ]
 
 
